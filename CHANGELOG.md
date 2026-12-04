@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2 — 2026
+
+- Installable as an app (PWA): web manifest (Catalan and English), service worker with offline cache, original icons.
+- **Help → Install app…** entry in both languages.
+- With the installed app (Chrome and Edge on desktop), `.md` files can be opened directly from the file manager.
+- The single-file HTML keeps working without installation. Same editor functionality as 2.1.
+
 ## 2.1 — 2026
 
 - Interface translated to English: new file `guaitaMDeditor_v2.1_en.html`. The Catalan file is `guaitaMDeditor_v2.1.html`.

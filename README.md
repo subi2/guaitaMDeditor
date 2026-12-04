@@ -1,9 +1,9 @@
-# guaita.MDeditor 2.0
+# guaita.MDeditor 2.2
 
 A Word-style Markdown editor in a single HTML file. Part of the **Guaita Apps** suite.
 
 **Live page:** https://subi2.github.io/guaitaMDeditor/
-**Download:** [`guaitaMDeditor_v2.1_en.html`](guaitaMDeditor_v2.1_en.html) (English) · [`guaitaMDeditor_v2.1.html`](guaitaMDeditor_v2.1.html) (Català) — no installation, works offline.
+**Download:** [`guaitaMDeditor_v2.2_en.html`](guaitaMDeditor_v2.2_en.html) (English) · [`guaitaMDeditor_v2.2.html`](guaitaMDeditor_v2.2.html) (Català) — no installation, works offline.
 
 > The application interface is available in English and Catalan. This README and the project pages are available in English and Catalan.
 
@@ -21,7 +21,14 @@ A Word-style Markdown editor in a single HTML file. Part of the **Guaita Apps** 
 - **Own undo/redo stack** (500 steps) shared by the formatted and the code view.
 - **Find and replace**, focus mode, full-screen mode, word/line/character counter, local image embedding.
 - **Themes**: dark (Caixetí, default) and light.
+- **Installable as an app (PWA)**, with offline cache and opening of `.md` files from the system.
 - **Autosave** of the session in the browser and file open/save through the browser's file system access where available.
+
+## Install as an app (PWA)
+
+Open the live page over https and install it: Chrome and Edge show an install icon in the address bar (or use **Help → Install app…** inside the editor); on iOS use *Share → Add to Home Screen*. The installed app works offline and, in Chrome and Edge on desktop, can open `.md` files directly from the file manager.
+
+The downloaded single HTML file keeps working on its own, with no installation. Only the version served from GitHub Pages is installable, because a service worker needs https and a few extra files: `manifest.webmanifest`, `manifest.en.webmanifest`, `sw.js` and `icons/`.
 
 ## Requirements
 
@@ -29,7 +36,7 @@ A modern browser (Chrome, Edge, Firefox or Safari). File System Access (open and
 
 ## Usage
 
-Open `guaitaMDeditor_v2.1_en.html` (English) or `guaitaMDeditor_v2.1.html` (Català) in your browser. Everything is included in the file: no server, no CDN, no network connection needed.
+Open `guaitaMDeditor_v2.2_en.html` (English) or `guaitaMDeditor_v2.2.html` (Català) in your browser. Everything is included in the file: no server, no CDN, no network connection needed.
 
 ## Development
 
@@ -47,12 +54,12 @@ Licensed under the **GNU Affero General Public License v3.0 only** (`AGPL-3.0-on
 
 ---
 
-# guaita.MDeditor 2.0 (Català)
+# guaita.MDeditor 2.2 (Català)
 
 Editor de text Markdown estil Word en un únic fitxer HTML. Part de la suite **Guaita Apps**.
 
 **Pàgina:** https://subi2.github.io/guaitaMDeditor/
-**Descàrrega:** [`guaitaMDeditor_v2.1.html`](guaitaMDeditor_v2.1.html) (Català) · [`guaitaMDeditor_v2.1_en.html`](guaitaMDeditor_v2.1_en.html) (English) — sense instal·lació, funciona sense connexió.
+**Descàrrega:** [`guaitaMDeditor_v2.2.html`](guaitaMDeditor_v2.2.html) (Català) · [`guaitaMDeditor_v2.2_en.html`](guaitaMDeditor_v2.2_en.html) (English) — sense instal·lació, funciona sense connexió.
 
 ## Funcions
 
@@ -68,7 +75,14 @@ Editor de text Markdown estil Word en un únic fitxer HTML. Part de la suite **G
 - Desfer i refer propi (500 passos) compartit per la vista formatada i la de codi.
 - Cerca i substitució, mode focus, pantalla completa, comptador de paraules, línies i caràcters, i incrustació d'imatges locals.
 - Temes: fosc (Caixetí, per defecte) i clar.
+- Instal·lable com a app (PWA), amb memòria cau sense connexió i obertura de fitxers `.md` des del sistema.
 - Autodesat de la sessió al navegador i obertura i desat de fitxers amb l'API del sistema de fitxers del navegador quan està disponible.
+
+## Instal·la-la com a app (PWA)
+
+Obriu la pàgina publicada per https i instal·leu-la: Chrome i Edge mostren una icona d'instal·lació a la barra d'adreces (o useu **Ajuda → Instal·la l'aplicació…** dins l'editor); a iOS, *Comparteix → Afegeix a la pantalla d'inici*. L'app instal·lada funciona sense connexió i, a Chrome i Edge d'escriptori, pot obrir fitxers `.md` directament des de l'explorador.
+
+El fitxer HTML descarregat continua funcionant per ell mateix, sense instal·lació. Només la versió servida des de GitHub Pages és instal·lable, perquè un service worker necessita https i uns quants fitxers addicionals: `manifest.webmanifest`, `manifest.en.webmanifest`, `sw.js` i `icons/`.
 
 ## Requisits
 
@@ -76,7 +90,7 @@ Un navegador modern (Chrome, Edge, Firefox o Safari). L'API d'accés al sistema 
 
 ## Ús
 
-Obriu `guaitaMDeditor_v2.1.html` (Català) o `guaitaMDeditor_v2.1_en.html` (English) al navegador. Tot és dins del fitxer: no cal servidor, CDN ni connexió.
+Obriu `guaitaMDeditor_v2.2.html` (Català) o `guaitaMDeditor_v2.2_en.html` (English) al navegador. Tot és dins del fitxer: no cal servidor, CDN ni connexió.
 
 ## Desenvolupament
 
