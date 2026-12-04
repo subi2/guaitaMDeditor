@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3 — 2026
+
+- New original icon set: favicons (16/32/48, `favicon.ico`), monochrome and light variants, maskable/any PWA icons.
+- Favicon linked in the app and in the project pages.
+- Open Graph / Twitter metadata and social-preview images (1200×1200 and 1280×640).
+- Same editor functionality as 2.2.
+
 ## 2.2 — 2026
 
 - Installable as an app (PWA): web manifest (Catalan and English), service worker with offline cache, original icons.

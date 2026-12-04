@@ -7,16 +7,17 @@
   and refresh it from the network in the background (stale-while-revalidate).
   Bump VERSION on every release so old caches are removed.
 */
-var VERSION = '2.2';
+var VERSION = '2.3';
 var CACHE = 'guaitaMDeditor-v' + VERSION;
-var APP_CA = './guaitaMDeditor_v2.2.html';
-var APP_EN = './guaitaMDeditor_v2.2_en.html';
+var APP_CA = './guaitaMDeditor_v2.3.html';
+var APP_EN = './guaitaMDeditor_v2.3_en.html';
 var CORE = [
   './', './index.html', './ca/', './en/',
   APP_CA, APP_EN,
   './manifest.webmanifest', './manifest.en.webmanifest',
   './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png',
-  './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'
+  './icons/icon-maskable-512.png', './icons/apple-touch-icon.png',
+  './favicon.ico', './icons/favicon-16.png', './icons/favicon-32.png', './icons/icon-mono-512.png'
 ];
 
 self.addEventListener('install', function (e) {

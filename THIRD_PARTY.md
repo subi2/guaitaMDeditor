@@ -1,6 +1,6 @@
 # Third-party software
 
-guaita.MDeditor embeds the following libraries inside `guaitaMDeditor_v2.2.html`. Their licences are included below as required.
+guaita.MDeditor embeds the following libraries inside `guaitaMDeditor_v2.3.html`. Their licences are included below as required.
 
 | Component | Version | Licence | Copyright |
 |---|---|---|---|
@@ -18,6 +18,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ---
 
-The IBM Plex fonts are not embedded; the editor uses the fonts installed on the user's system and falls back to generic system fonts.
+The social-preview images were rendered with the Inter typeface (SIL Open Font License 1.1), which is not distributed with the project. The IBM Plex fonts are not embedded; the editor uses the fonts installed on the user's system and falls back to generic system fonts.
 
-The application icons in `icons/` are original artwork by the author, released under AGPL-3.0-only together with the rest of the project.
+The application icons in `icons/` are original artwork by the author (icons and social-preview images), released under AGPL-3.0-only together with the rest of the project.

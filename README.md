@@ -1,9 +1,9 @@
-# guaita.MDeditor 2.2
+# guaita.MDeditor 2.3
 
 A Word-style Markdown editor in a single HTML file. Part of the **Guaita Apps** suite.
 
 **Live page:** https://subi2.github.io/guaitaMDeditor/
-**Download:** [`guaitaMDeditor_v2.2_en.html`](guaitaMDeditor_v2.2_en.html) (English) · [`guaitaMDeditor_v2.2.html`](guaitaMDeditor_v2.2.html) (Català) — no installation, works offline.
+**Download:** [`guaitaMDeditor_v2.3_en.html`](guaitaMDeditor_v2.3_en.html) (English) · [`guaitaMDeditor_v2.3.html`](guaitaMDeditor_v2.3.html) (Català) — no installation, works offline.
 
 > The application interface is available in English and Catalan. This README and the project pages are available in English and Catalan.
 
@@ -30,13 +30,17 @@ Open the live page over https and install it: Chrome and Edge show an install ic
 
 The downloaded single HTML file keeps working on its own, with no installation. Only the version served from GitHub Pages is installable, because a service worker needs https and a few extra files: `manifest.webmanifest`, `manifest.en.webmanifest`, `sw.js` and `icons/`.
 
+## Icons and social preview
+
+Original icon set in `icons/` (app icons, maskable and monochrome variants, favicons, `favicon.ico`) and social-preview images: `icons/social-preview.png` (1200×1200, square) and `icons/social-preview-1280x640.png` (GitHub format). To use the latter on GitHub: *Settings → General → Social preview → Upload an image*.
+
 ## Requirements
 
 A modern browser (Chrome, Edge, Firefox or Safari). File System Access (open and save over the original file) is available in Chromium-based browsers; other browsers fall back to standard download and upload.
 
 ## Usage
 
-Open `guaitaMDeditor_v2.2_en.html` (English) or `guaitaMDeditor_v2.2.html` (Català) in your browser. Everything is included in the file: no server, no CDN, no network connection needed.
+Open `guaitaMDeditor_v2.3_en.html` (English) or `guaitaMDeditor_v2.3.html` (Català) in your browser. Everything is included in the file: no server, no CDN, no network connection needed.
 
 ## Development
 
@@ -54,12 +58,12 @@ Licensed under the **GNU Affero General Public License v3.0 only** (`AGPL-3.0-on
 
 ---
 
-# guaita.MDeditor 2.2 (Català)
+# guaita.MDeditor 2.3 (Català)
 
 Editor de text Markdown estil Word en un únic fitxer HTML. Part de la suite **Guaita Apps**.
 
 **Pàgina:** https://subi2.github.io/guaitaMDeditor/
-**Descàrrega:** [`guaitaMDeditor_v2.2.html`](guaitaMDeditor_v2.2.html) (Català) · [`guaitaMDeditor_v2.2_en.html`](guaitaMDeditor_v2.2_en.html) (English) — sense instal·lació, funciona sense connexió.
+**Descàrrega:** [`guaitaMDeditor_v2.3.html`](guaitaMDeditor_v2.3.html) (Català) · [`guaitaMDeditor_v2.3_en.html`](guaitaMDeditor_v2.3_en.html) (English) — sense instal·lació, funciona sense connexió.
 
 ## Funcions
 
@@ -84,13 +88,17 @@ Obriu la pàgina publicada per https i instal·leu-la: Chrome i Edge mostren una
 
 El fitxer HTML descarregat continua funcionant per ell mateix, sense instal·lació. Només la versió servida des de GitHub Pages és instal·lable, perquè un service worker necessita https i uns quants fitxers addicionals: `manifest.webmanifest`, `manifest.en.webmanifest`, `sw.js` i `icons/`.
 
+## Icones i previsualització social
+
+Joc d'icones original a `icons/` (icones d'app, variants maskable i monocromàtica, favicons i `favicon.ico`) i imatges de previsualització social: `icons/social-preview.png` (1200×1200, quadrada) i `icons/social-preview-1280x640.png` (format GitHub). Per usar la segona a GitHub: *Settings → General → Social preview → Upload an image*.
+
 ## Requisits
 
 Un navegador modern (Chrome, Edge, Firefox o Safari). L'API d'accés al sistema de fitxers (obrir i desar sobre el fitxer original) està disponible als navegadors basats en Chromium; la resta usa descàrrega i pujada estàndard.
 
 ## Ús
 
-Obriu `guaitaMDeditor_v2.2.html` (Català) o `guaitaMDeditor_v2.2_en.html` (English) al navegador. Tot és dins del fitxer: no cal servidor, CDN ni connexió.
+Obriu `guaitaMDeditor_v2.3.html` (Català) o `guaitaMDeditor_v2.3_en.html` (English) al navegador. Tot és dins del fitxer: no cal servidor, CDN ni connexió.
 
 ## Desenvolupament
 

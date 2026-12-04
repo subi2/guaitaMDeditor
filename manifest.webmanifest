@@ -5,7 +5,7 @@
   "description": "Editor de text Markdown estil Word en un únic fitxer. Part de la suite Guaita Apps.",
   "lang": "ca",
   "dir": "ltr",
-  "start_url": "./guaitaMDeditor_v2.2.html?source=pwa",
+  "start_url": "./guaitaMDeditor_v2.3.html?source=pwa",
   "scope": "./",
   "display": "standalone",
   "background_color": "#090b08",
@@ -15,11 +15,12 @@
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
     { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-mono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "monochrome" },
     { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ],
   "file_handlers": [
     {
-      "action": "./guaitaMDeditor_v2.2.html",
+      "action": "./guaitaMDeditor_v2.3.html",
       "accept": { "text/markdown": [".md", ".markdown", ".mdown"] }
     }
   ]
