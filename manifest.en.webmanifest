@@ -5,7 +5,7 @@
   "description": "A Word-style Markdown editor in a single file. Part of the Guaita Apps suite.",
   "lang": "en",
   "dir": "ltr",
-  "start_url": "./guaitaMDeditor_v2.4.2_en.html?source=pwa",
+  "start_url": "./guaitaMDeditor_v2.4.3_en.html?source=pwa",
   "scope": "./",
   "display": "standalone",
   "background_color": "#090b08",
@@ -20,7 +20,7 @@
   ],
   "file_handlers": [
     {
-      "action": "./guaitaMDeditor_v2.4.2_en.html",
+      "action": "./guaitaMDeditor_v2.4.3_en.html",
       "accept": { "text/markdown": [".md", ".markdown", ".mdown"] }
     }
   ]

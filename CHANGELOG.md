@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.3 — 2026
+
+- The program icon in the top-left corner (and in About) is now the project's M↓ mark, the same as the favicon and the app icons, replacing the old placeholder glyph.
+
 ## 2.4.2 — 2026
 
 - The print header and signature switches now appear in both **File → Export** and **File → Print** (they are the same two settings). Clicking them only toggles the check mark; the menu stays open.
