@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.5.0 — 2026
+
+- **Welcome screen** shown whenever the editor opens without a file: search box, list of recent files, New / Open / Continue buttons, **Install app** button (when installable) and a drop zone. Esc or "Continue editing" closes it; it can be switched off from its own checkbox and reopened from Help → Welcome screen.
+- **Recent files**: only the file name and the last open/save date are stored, plus a handle to the original file (IndexedDB, in your browser; no content is copied). Browsers do not expose the full path, so the location cannot be shown. Needs a Chromium-based browser (Chrome, Edge); elsewhere the list is replaced by a note.
+- Files dropped onto the window or opened from the installed app (file association) are also added to the recents when the browser provides a handle; if a file is already open it is just selected.
+
 ## 2.4.3 — 2026
 
 - The program icon in the top-left corner (and in About) is now the project's M↓ mark, the same as the favicon and the app icons, replacing the old placeholder glyph.
