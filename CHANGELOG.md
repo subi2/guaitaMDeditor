@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.5.1 — 2026
+
+- The welcome screen is now a modal window over the interface (dimmed, blurred background; Esc, × or a click outside closes it) instead of a full page. Content unchanged.
+
 ## 2.5.0 — 2026
 
 - **Welcome screen** shown whenever the editor opens without a file: search box, list of recent files, New / Open / Continue buttons, **Install app** button (when installable) and a drop zone. Esc or "Continue editing" closes it; it can be switched off from its own checkbox and reopened from Help → Welcome screen.

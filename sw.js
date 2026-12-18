@@ -7,10 +7,10 @@
   and refresh it from the network in the background (stale-while-revalidate).
   Bump VERSION on every release so old caches are removed.
 */
-var VERSION = '2.5.0';
+var VERSION = '2.5.1';
 var CACHE = 'guaitaMDeditor-v' + VERSION;
-var APP_CA = './guaitaMDeditor_v2.5.0.html';
-var APP_EN = './guaitaMDeditor_v2.5.0_en.html';
+var APP_CA = './guaitaMDeditor_v2.5.1.html';
+var APP_EN = './guaitaMDeditor_v2.5.1_en.html';
 var CORE = [
   './', './index.html', './ca/', './en/',
   APP_CA, APP_EN,
