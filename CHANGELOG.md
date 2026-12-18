@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.1 — 2026
+
+- Two independent switches under File → Print: **print header** (file name and guaita.MDeditor) and **signature** (SBS BIM · 2026). Both are remembered in the browser; the signature also applies to the `.html`, `.docx`, `.rtf`, `.tex` and `.txt` exports. Both on by default.
+
 ## 2.4 — 2026
 
 - **Lettered lists** as a Markdown extension: `a.`, `A.`, `i.`, `I.` (also with `)`), nested, in the formatted view, code view, HTML and LaTeX exports. New Paragraph → Lettered list menu and ribbon button; one-time extension notice.
