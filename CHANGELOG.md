@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.2 — 2026
+
+- The print header and signature switches now appear in both **File → Export** and **File → Print** (they are the same two settings). Clicking them only toggles the check mark; the menu stays open.
+
 ## 2.4.1 — 2026
 
 - Two independent switches under File → Print: **print header** (file name and guaita.MDeditor) and **signature** (SBS BIM · 2026). Both are remembered in the browser; the signature also applies to the `.html`, `.docx`, `.rtf`, `.tex` and `.txt` exports. Both on by default.
