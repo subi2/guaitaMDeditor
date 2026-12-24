@@ -57,6 +57,10 @@ The project is intentionally simple:
 - Third-party libraries (marked, Turndown and its GFM plugin) are embedded and documented in [THIRD_PARTY.md](THIRD_PARTY.md).
 - Changes are recorded in [CHANGELOG.md](CHANGELOG.md).
 
+## Visit statistics
+
+The presentation pages (`ca/index.html` and `en/index.html`) load the [GoatCounter](https://www.goatcounter.com) script to count visits and clicks (events `obre/`, `descarrega/` and `codi/`). It uses no cookies and does not store the IP, and it only runs on `subi2.github.io`. **The editor carries no counter** and works fully offline.
+
 ## Licence
 
 Copyright (C) 2026 SBS BiM Consulting, Jordi Subirós.
@@ -119,6 +123,10 @@ Obriu `guaitaMDeditor_v2.5.1.html` (Català) o `guaitaMDeditor_v2.5.1_en.html` (
 - Un únic fitxer HTML, JavaScript pur i CSS al mateix fitxer.
 - Les biblioteques de tercers (marked, Turndown i el seu connector GFM) hi són incrustades i documentades a [THIRD_PARTY.md](THIRD_PARTY.md).
 - Els canvis es registren a [CHANGELOG.md](CHANGELOG.md).
+
+## Estadístiques de visites
+
+Les pàgines de presentació (`ca/index.html` i `en/index.html`) carreguen l'script de [GoatCounter](https://www.goatcounter.com) per comptar visites i clics (esdeveniments `obre/`, `descarrega/` i `codi/`). No usa galetes ni desa la IP, i només s'activa a `subi2.github.io`. **L'editor no porta cap comptador** i funciona totalment sense connexió.
 
 ## Llicència
 

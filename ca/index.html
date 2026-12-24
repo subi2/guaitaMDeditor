@@ -50,9 +50,9 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
   <p class="lang">Català · <a href="../en/">English</a></p>
   <h1>guaita.MD<span>editor</span> 2.5.1</h1>
   <p class="lead">Editor de text Markdown estil Word en un únic fitxer HTML. Escriviu en una pàgina formatada, obteniu Markdown net i exporteu a Markdown, HTML, LaTeX o text. Part de la suite Guaita Apps.</p>
-  <a class="btn" href="../guaitaMDeditor_v2.5.1.html">Obre l'editor</a>
-  <a class="btn alt" href="../guaitaMDeditor_v2.5.1_en.html">English</a>
-  <a class="btn alt" href="https://github.com/subi2/guaitaMDeditor/releases">Descàrrega</a>
+  <a class="btn" href="../guaitaMDeditor_v2.5.1.html" data-gc="obre/guaitaMDeditor-ca">Obre l'editor</a>
+  <a class="btn alt" href="../guaitaMDeditor_v2.5.1_en.html" data-gc="obre/guaitaMDeditor-en">English</a>
+  <a class="btn alt" href="../guaitaMDeditor_v2.5.1.html" download data-gc="descarrega/guaitaMDeditor-ca">Descarrega l'HTML</a>
 
   <h2>Què fa</h2>
   <div class="card"><ul>
@@ -70,10 +70,18 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
   <h2>Requisits i idioma</h2>
   <p>Qualsevol navegador modern. Funciona sense connexió: tot és dins del fitxer. La interfície és en català i anglès. Des d'aquesta pàgina també es pot instal·lar com a app (PWA) i llavors funciona sense connexió.</p>
 
+  <h2>Privacitat</h2>
+  <p>L'editor treballa al teu navegador: els documents no s'envien enlloc. La sessió i la llista de fitxers recents es desen només al navegador (emmagatzematge local i IndexedDB). Aquesta pàgina de presentació compta visites i clics amb <a href="https://www.goatcounter.com" target="_blank" rel="noopener noreferrer">GoatCounter</a>, sense galetes i sense desar la IP; l'editor no porta cap comptador.</p>
+
   <h2>Llicència</h2>
-  <p>Copyright (C) 2026 SBS BiM Consulting, Jordi Subirós. Programari lliure sota la <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU Affero General Public License v3.0 only</a> (AGPL-3.0-only). Codi font: <a href="https://github.com/subi2/guaitaMDeditor">github.com/subi2/guaitaMDeditor</a>.</p>
+  <p>Copyright (C) 2026 SBS BiM Consulting, Jordi Subirós. Programari lliure sota la <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU Affero General Public License v3.0 only</a> (AGPL-3.0-only). Codi font: <a href="https://github.com/subi2/guaitaMDeditor" data-gc="codi/guaitaMDeditor">github.com/subi2/guaitaMDeditor</a>.</p>
 
   <footer>© 2026 SBS BIM · Guaita Apps</footer>
 </main>
+<script>
+/* Estadístiques de visites (GoatCounter): només a la pàgina publicada, mai en una còpia local. L'editor no en porta. */
+if(location.hostname==='subi2.github.io'){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://guaitaapps.goatcounter.com/count');document.head.appendChild(g)}
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[data-gc]');if(a&&window.goatcounter&&window.goatcounter.count){const n=a.getAttribute('data-gc');window.goatcounter.count({path:n,title:n,event:true})}});
+</script>
 </body>
 </html>

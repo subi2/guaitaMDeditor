@@ -1,5 +1,9 @@
 # Changelog
 
+## Landing (the app stays at 2.5.1)
+
+- Presentation pages (`ca/`, `en/`): visit statistics with GoatCounter (no cookies; only on `subi2.github.io`), events for opening, downloading and the source code; the download button now delivers the HTML file directly; new privacy note. The editor itself is unchanged and carries no counter.
+
 ## 2.5.1 — 2026
 
 - The welcome screen is now a modal window over the interface (dimmed, blurred background; Esc, × or a click outside closes it) instead of a full page. Content unchanged.
